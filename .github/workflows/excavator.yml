@@ -1,3 +1,4 @@
+# Updates bucket/sect.json from the sect releases (checkver and autoupdate).
 name: Excavator
 
 on:
