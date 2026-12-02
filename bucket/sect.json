@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Cisco-style section filter for text, JSON, YAML, TOML and XML",
     "homepage": "https://github.com/simnv/sect",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/simnv/sect/releases/download/v0.1.0/sect-cli-x86_64-pc-windows-msvc.zip",
-            "hash": "2eff0d9dba3be2f1dddeb1b79b32e305af26c0ded78cd096912939ea82f5d703"
+            "url": "https://github.com/simnv/sect/releases/download/v0.2.0/sect-cli-x86_64-pc-windows-msvc.zip",
+            "hash": "e8e7ed29a722ff15dbc83bcc9b3700c8b5bc1f373b5ef4331977a25836ab8f8b"
         }
     },
     "bin": [
